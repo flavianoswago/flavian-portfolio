@@ -1,4 +1,5 @@
 import Image from "next/image";
+import profileImage from "@/app/images/profile.png";
 import Icon from "@/components/Icon";
 import SocialLinks from "@/components/SocialLinks";
 import StudioFooter from "@/components/StudioFooter";
@@ -49,7 +50,7 @@ export default function HomePage() {
           </div>
           <div className="studio-hero-visual">
             <div className="studio-portrait-frame">
-              <Image src="/flavian-profile.png" alt="Flavian Oswago" width={1207} height={1303} priority sizes="(max-width: 760px) 78vw, 430px" className="studio-portrait"/>
+              <Image src={profileImage} alt="Flavian Oswago" width={1207} height={1303} priority sizes="(max-width: 760px) 78vw, 430px" className="studio-portrait"/>
               <div className="studio-portrait-caption"><span>F.O. DIGITAL STUDIO</span><b>Technology made useful.</b></div>
             </div>
             <span className="studio-hero-orbit studio-orbit-one" aria-hidden="true"/>

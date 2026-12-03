@@ -2,6 +2,22 @@
 // Store screenshots in public and reference them from the root URL, such as /pharmacy-dashboard.png.
 const projects = [
   {
+    id: "english-brain-challenge",
+    title: "English Brain Challenge",
+    type: "Application",
+    category: "Applications",
+    status: "Completed",
+    description: "An interactive English learning platform for primary and secondary students, with engaging practice in spelling, grammar, vocabulary, punctuation, reading comprehension, quizzes, and examinations.",
+    objectives: ["Help learners strengthen English language skills through interactive practice", "Support both primary and secondary school students"],
+    features: ["Spelling, grammar, vocabulary, and punctuation practice", "Reading comprehension activities", "Quizzes and examinations"],
+    technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS"],
+    liveUrl: "https://english-brain-challenge-ofjx.vercel.app/",
+    repositoryUrl: "",
+    screenshot: "/english-brain-challenge-png.PNG",
+    screenshotAlt: "English Brain Challenge learning platform screenshot",
+    icon: "graduation",
+  },
+  {
     id: "pharmacy-management-dashboard",
     title: "Pharmacy Management Dashboard",
     type: "Dashboard",

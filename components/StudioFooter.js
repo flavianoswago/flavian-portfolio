@@ -32,7 +32,7 @@ export default function StudioFooter() {
           <a href="/Flavian_Adhiambo_CV.pdf" download="Flavian_Adhiambo_CV.pdf">Download Flavian’s CV</a>
         </section>
       </div>
-      <div className="studio-footer-bottom"><span>© {new Date().getFullYear()} F.O. Digital Studio</span><a href="/#home">Back to top ↑</a></div>
+      <div className="studio-footer-bottom"><span>© {new Date().getFullYear()} F.O. Digital Studio</span><span>Prepared by Flavian Oswago</span><a href="/#home">Back to top ↑</a></div>
     </footer>
   );
 }

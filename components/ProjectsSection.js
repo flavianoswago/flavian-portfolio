@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import profileImage from "@/app/images/profile.png";
 import Icon from "@/components/Icon";
 import projects from "@/app/projects";
 
@@ -35,7 +36,7 @@ function PortfolioPreview() {
           <small>Web development · Frontend · Design</small>
           <span className="portfolio-preview-cta">Explore projects ↗</span>
         </div>
-        <div className="portfolio-preview-photo"><Image src="/flavian-profile.png" alt="" fill sizes="180px"/></div>
+        <div className="portfolio-preview-photo"><Image src={profileImage} alt="" fill sizes="180px"/></div>
       </div>
       <span className="project-preview-caption">Illustrative preview · not a screenshot</span>
     </div>
@@ -136,6 +137,7 @@ export default function ProjectsSection() {
               {project.technologies?.length > 0 && <div className="project-tech-list">{project.technologies.map((technology) => <span key={technology}>{technology}</span>)}</div>}
               <div className="project-card-actions">
                 {project.liveUrl && <SafeProjectLink href={project.liveUrl} className="button button-primary">View Project <span aria-hidden="true">↗</span></SafeProjectLink>}
+                {project.screenshot && <SafeProjectLink href={project.screenshot} className="button button-secondary">View Screenshot <span aria-hidden="true">↗</span></SafeProjectLink>}
                 <button type="button" className="button button-secondary" onClick={() => setSelectedProject(project)}>View Details <span aria-hidden="true">↗</span></button>
                 {project.repositoryUrl && <SafeProjectLink href={project.repositoryUrl} className="button button-secondary">GitHub ↗</SafeProjectLink>}
               </div>
