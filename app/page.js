@@ -64,7 +64,7 @@ export default function HomePage() {
               <p className="studio-eyebrow">ABOUT THE STUDIO</p>
               <h2>Digital ideas, shaped into practical solutions.</h2>
               <p className="studio-about-name">F.O. Digital Studio · Flavian Oswago</p>
-              <a className="studio-text-link" href="/Flavian_Adhiambo_CV.pdf" target="_blank" rel="noopener noreferrer">View Flavian’s CV <span aria-hidden="true">↗</span></a>
+              <a className="studio-text-link" href="/Flavian-Oswago-CV.pdf" target="_blank" rel="noopener noreferrer">View Flavian’s CV <span aria-hidden="true">↗</span></a>
             </div>
             <div className="studio-about-copy">
               <p>F.O. Digital Studio is a digital solutions studio that helps individuals, businesses and organisations turn ideas into practical digital products through web development, software solutions, dashboards and digital skills training.</p>

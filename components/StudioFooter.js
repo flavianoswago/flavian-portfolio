@@ -29,7 +29,7 @@ export default function StudioFooter() {
           <a href={"mailto:" + contactInfo.email}>{contactInfo.email}</a>
           <a href={"tel:" + contactInfo.phone}>{contactInfo.phone}</a>
           <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp · {contactInfo.whatsapp}</a>
-          <a href="/Flavian_Adhiambo_CV.pdf" download="Flavian_Adhiambo_CV.pdf">Download Flavian’s CV</a>
+          <a href="/Flavian-Oswago-CV.pdf" download="Flavian-Oswago-CV.pdf">Download Flavian’s CV</a>
         </section>
       </div>
       <div className="studio-footer-bottom"><span>© {new Date().getFullYear()} F.O. Digital Studio</span><span>Prepared by Flavian Oswago</span><a href="/#home">Back to top ↑</a></div>
